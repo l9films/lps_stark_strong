@@ -1,7 +1,7 @@
 {
   "rewrites": [
-    { "source": "/lps/fecha-ano-26", "destination": "/lps/2026-12-fecha-ano/" },
-    { "source": "/lps/fecha-ano-26/", "destination": "/lps/2026-12-fecha-ano/" },
-    { "source": "/lps/fecha-ano-26/:path+", "destination": "/lps/2026-12-fecha-ano/:path+" }
+    { "source": "/lps/2026-12-fecha-ano", "destination": "/lps/fecha-ano-26/" },
+    { "source": "/lps/2026-12-fecha-ano/", "destination": "/lps/fecha-ano-26/" },
+    { "source": "/lps/2026-12-fecha-ano/:path+", "destination": "/lps/fecha-ano-26/:path+" }
   ]
 }
