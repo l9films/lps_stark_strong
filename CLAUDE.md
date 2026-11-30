@@ -46,7 +46,7 @@ Atualize esta tabela a cada LP criada, publicada ou encerrada.
 
 Status possíveis: `briefing` → `em produção` → `em revisão` → `publicada` → `encerrada`.
 
-**URL oficial das LPs:** sempre `starkstrong.com.br/campanha/<slug>` (ex.: `starkstrong.com.br/campanha/fecha-ano-26`).
+**URL oficial das LPs:** `www.starkstrong.com.br/campanha/<pasta>` serve direto `lps/<pasta>/` (ex.: `/campanha/2026-12-fecha-ano`). Links curtos (ex.: `/campanha/fecha-ano-26`) são apelidos: rewrite no `vercel.json` da raiz apontando para a pasta da LP.
 
 ---
 
