@@ -1,4 +1,4 @@
-# Saldão de Natal Stark Strong · dez/2026
+# LP Fecha Ano Stark Strong 2026 (antes "Saldão de Natal")
 
 Prévia de layout da LP de queima de estoque de Natal. Mesma mecânica da [Black Stark](../2026-11-black-stark/): catálogo com filtro por desconto → seleção → orçamento pelo WhatsApp.
 
@@ -44,9 +44,9 @@ Ainda sem GTM, sem captura de UTM e sem eventos de envio do formulário (a Black
 
 ## WhatsApp, rastreamento e esgotados (27/11/2026)
 - Botão "Enviar pelo WhatsApp" abre wa.me/5545999265525 com a seleção, total no PIX e dados do formulário.
-- A primeira linha da mensagem traz **"Natal 2026"**: é a palavra-chave do Salesbot do Kommo para aplicar a etiqueta "Campanha Natal" (independe do nome final da campanha).
+- A primeira linha da mensagem traz **"Fecha Ano Stark Strong"**: o Salesbot do Kommo aplica a etiqueta "Campanha Natal" quando a mensagem contém **"Fecha Ano"**.
 - GTM-N8D9H6CS no head + noscript (mesmo container da Black). UTMs em localStorage `ss_utms` (last-touch).
 - dataLayer: `add_to_orcamento` (produto, categoria `natal-26`, codigo), `formulario_enviado` (form_id `natal-26`) e `orcamento_enviado` (origem, itens, valor, moeda BRL + UTMs).
-- canonical/og apontam para https://starkstrong.com.br/campanha/natal-26/ — a pasta desta LP deve ser servida nesse caminho (`img/` relativo).
+- canonical/og apontam para https://starkstrong.com.br/campanha/fecha-ano-26/ — a pasta desta LP deve ser servida nesse caminho (`img/` relativo).
 - Estoque 0 no array `P` = card fica na página como **ESGOTADO** (foto em cinza, botão desativado). O letreiro "Até X% OFF" e as máquinas do hero usam só o que tem estoque.
-- [ ] Remover o `noindex` quando o nome da campanha for definido.
+- [x] Nome definido (30/11/2026): **Fecha Ano Stark Strong** — `noindex` removido. Pasta renomeada de `2026-12-saldao-natal` para `2026-12-fecha-ano`; categoria do dataLayer `fecha-ano-26`.
