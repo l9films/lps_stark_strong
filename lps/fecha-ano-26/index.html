@@ -345,7 +345,7 @@ bk.innerHTML=Array.from({length:16},(_,i)=>{const s=rnd(30,120);return `<i style
 /* máquinas em destaque (50% OFF) */
 const FEAT=['9114','9030','9069','9205','9002'].map(c=>P.find(x=>x.c===c&&x.e>0)).filter(Boolean);
 const shots=document.getElementById('shots'),tagx=document.getElementById('tagx'),dots=document.getElementById('dots');
-shots.innerHTML=FEAT.map((x,i)=>`<figure class="shot${i?'':' cur'}"><img src="${IMG}${x.c}.jpg" alt="${esc(x.n)}" width="1000" height="1000"${i?' loading="lazy"':' fetchpriority="high"'}></figure>`).join('');
+shots.innerHTML=FEAT.map((x,i)=>`<figure class="shot${i?'':' cur'}"><img src="${IMG}${x.c}.jpg?v=20261201b" alt="${esc(x.n)}" width="1000" height="1000"${i?' loading="lazy"':' fetchpriority="high"'}></figure>`).join('');
 dots.innerHTML=FEAT.map((x,i)=>`<button type="button" aria-label="${esc(x.n)}" aria-current="${!i}"></button>`).join('');
 let cur=0,timer;
 function show(i){
@@ -404,7 +404,7 @@ const sel=new Set();
 const grid=document.getElementById('grid'),msg=document.getElementById('msg');
 function render(){
   grid.innerHTML=[...P].sort((a,b)=>(b.e>0)-(a.e>0)).map(x=>{const on=sel.has(x.c),out=x.e<=0;
-    return `<article class="card${on?' on':''}${out?' out':''}"><div class="ph"><img loading="lazy" src="${IMG}${x.c}.jpg" alt="${esc(x.n)}" width="1000" height="1000"><span class="tag">${out?'ESGOTADO':x.o+'% OFF'}</span></div><div class="cb"><h3>${esc(x.n)}</h3><span class="cod">Cód. ${x.c}</span><div class="pr"><s>${brl(x.p)}</s><span class="num">${brl(por(x))}</span></div><span class="stock">${out?'Sem unidades em estoque':`Só ${x.e} ${x.e>1?'unidades':'unidade'} em estoque`}</span><div class="add"><button class="btn" type="button" data-c="${x.c}"${out?' disabled':''}>${out?'Esgotado':on?'Remover do orçamento':'Adicionar ao orçamento'}</button></div></div></article>`}).join('');
+    return `<article class="card${on?' on':''}${out?' out':''}"><div class="ph"><img loading="lazy" src="${IMG}${x.c}.jpg?v=20261201b" alt="${esc(x.n)}" width="1000" height="1000"><span class="tag">${out?'ESGOTADO':x.o+'% OFF'}</span></div><div class="cb"><h3>${esc(x.n)}</h3><span class="cod">Cód. ${x.c}</span><div class="pr"><s>${brl(x.p)}</s><span class="num">${brl(por(x))}</span></div><span class="stock">${out?'Sem unidades em estoque':`Só ${x.e} ${x.e>1?'unidades':'unidade'} em estoque`}</span><div class="add"><button class="btn" type="button" data-c="${x.c}"${out?' disabled':''}>${out?'Esgotado':on?'Remover do orçamento':'Adicionar ao orçamento'}</button></div></div></article>`}).join('');
   const items=P.filter(x=>sel.has(x.c)),tot=items.reduce((a,x)=>a+por(x),0);
   document.getElementById('sel').innerHTML=items.length?`<ul>${items.map(x=>`<li><span>${esc(x.n)} · ${x.c}</span><span class="num">${brl(por(x))}</span></li>`).join('')}</ul><div class="tot"><span>Total no PIX</span><span class="num">${brl(tot)}</span></div>`:'<p class="empty">Nenhum equipamento selecionado ainda.</p>';
 }
