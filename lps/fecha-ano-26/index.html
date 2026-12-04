@@ -382,7 +382,7 @@ const roC=new ResizeObserver(sizeSnow);roC.observe(cv);requestAnimationFrame(tic
 const START=new Date('2026-12-07T00:00:00-03:00'),END=new Date('2026-12-26T23:59:59-03:00');
 const cnt=document.getElementById('count');
 function count(){const now=new Date();let target,label;
-  if(now<START){target=START;label='Começa em'}else if(now<END){target=END;label='Termina em'}else{cnt.innerHTML='<p>Campanha encerrada</p>';return}
+  if(now<END){target=END;label='Termina em'}else{cnt.innerHTML='<p>Campanha encerrada</p>';return}
   let s=Math.max(0,Math.floor((target-now)/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);
   cnt.innerHTML=`<p>${label}</p>`+[[d,'dias'],[h,'horas'],[m,'min']].map(([v,l])=>`<div><span class="num">${String(v).padStart(2,'0')}</span><span>${l}</span></div>`).join('')}
 count();setInterval(count,30000);
