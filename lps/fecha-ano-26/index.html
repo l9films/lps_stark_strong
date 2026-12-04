@@ -12,7 +12,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fecha Ano Stark Strong</title>
 <link rel="icon" type="image/png" sizes="48x48" href="img/favicon-48.png">
-<meta name="description" content="Fecha Ano Stark Strong: até 50% OFF em equipamentos de academia à pronta entrega. De 07/12 a 26/12/2026 ou enquanto durar o estoque.">
+<meta name="description" content="Fecha Ano Stark Strong: até 50% OFF em equipamentos de academia à pronta entrega. Até 18/12/2026 às 17h58 ou enquanto durar o estoque.">
 <link rel="canonical" href="https://starkstrong.com.br/campanha/fecha-ano-26/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
@@ -190,13 +190,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <svg class="strand" id="strand" aria-hidden="true"></svg>
   <div class="wrap hgrid">
     <div>
-      <p class="kicker">Fecha Ano · 07 a 26/12</p>
+      <p class="kicker">Fecha Ano · até 18/12</p>
       <h1>Fecha Ano <b>Stark Strong</b></h1>
       <p class="upto fade">Até</p>
       <svg class="mq" id="mq" role="img" aria-label="50% OFF"></svg>
       <div class="fade">
         <p class="sub">Em equipamentos selecionados, <b>à pronta entrega</b>. Unidades contadas, e algumas já esgotaram.</p>
-        <p class="fine">À vista no PIX · frete não incluso · até 26/12/2026 ou enquanto durar o estoque</p>
+        <p class="fine">À vista no PIX · frete não incluso · até 18/12/2026 às 17h58 ou enquanto durar o estoque</p>
         <div class="ctas">
           <a class="btn" href="#produtos">Ver equipamentos</a>
           <a class="btn ghost" href="#orcamento">Pedir orçamento</a>
@@ -237,7 +237,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <p class="msg" id="msg" role="alert"></p>
       <button class="btn" type="submit">Enviar pelo WhatsApp</button>
       <p class="lgpd">Seus dados são usados só para este atendimento, conforme a LGPD.</p>
-      <p class="conds">Pagamento à vista no PIX, sem parcelamento. Frete não incluso. Válido de 07/12 a 26/12/2026 ou enquanto durar o estoque.</p>
+      <p class="conds">Pagamento à vista no PIX, sem parcelamento. Frete não incluso. Válido até 18/12/2026 às 17h58 ou enquanto durar o estoque.</p>
     </form>
   </div>
 </section>
@@ -379,13 +379,13 @@ function tick(){const W=cv.clientWidth,H=cv.clientHeight;cx2.clearRect(0,0,W,H);
 const roC=new ResizeObserver(sizeSnow);roC.observe(cv);requestAnimationFrame(tick);
 
 /* contagem */
-const START=new Date('2026-12-07T00:00:00-03:00'),END=new Date('2026-12-26T23:59:59-03:00');
+const START=new Date('2026-12-07T00:00:00-03:00'),END=new Date('2026-12-18T17:58:00-03:00');
 const cnt=document.getElementById('count');
 function count(){const now=new Date();let target,label;
   if(now<END){target=END;label='Termina em'}else{cnt.innerHTML='<p>Campanha encerrada</p>';return}
-  let s=Math.max(0,Math.floor((target-now)/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);
-  cnt.innerHTML=`<p>${label}</p>`+[[d,'dias'],[h,'horas'],[m,'min']].map(([v,l])=>`<div><span class="num">${String(v).padStart(2,'0')}</span><span>${l}</span></div>`).join('')}
-count();setInterval(count,30000);
+  let s=Math.max(0,Math.floor((target-now)/1000));const d=Math.floor(s/86400);s%=86400;const h=Math.floor(s/3600);s%=3600;const m=Math.floor(s/60);s%=60;
+  cnt.innerHTML=`<p>${label}</p>`+[[d,'dias'],[h,'horas'],[m,'min'],[s,'seg']].map(([v,l])=>`<div><span class="num">${String(v).padStart(2,'0')}</span><span>${l}</span></div>`).join('')}
+count();setInterval(count,1000);
 
 /* tagueamento: mesmo padrão da Black (dataLayer -> GTM-N8D9H6CS) */
 window.dataLayer=window.dataLayer||[];

@@ -42,7 +42,7 @@ Atualize esta tabela a cada LP criada, publicada ou encerrada.
 |----|-------|------------|----------------|--------|-----|
 | Glute Strong · Fitness Brasil Expo 2026 | `lps/2026-08-glute-strong-fitness-brasil` | GreatPages | Reserva de atendimento prioritário no stand F13 (Rua 1, 100 m²) · simulador de área | a confirmar (feira já ocorreu: 27–29/08/2026) | a preencher |
 | Black Stark Strong · Black Friday 2026 | `lps/2026-11-black-stark` | HTML estático | Queima de estoque geração 5 (até 50% OFF, PIX) · seleção de equipamentos → WhatsApp comercial | em revisão | prévia: https://l9films.github.io/lps_stark_strong/ · oficial: https://starkstrong.com.br/campanha/black-26 |
-| Fecha Ano Stark Strong 2026 | `lps/fecha-ano-26` | HTML estático | Queima de estoque 07–26/12 (até 50% OFF, PIX) · seleção → WhatsApp comercial (tag Kommo "Campanha Natal" pela palavra "Fecha Ano") | em revisão | oficial: https://www.starkstrong.com.br/campanha/fecha-ano-26 · prévia: https://l9films.github.io/lps_stark_strong/natal/ |
+| Fecha Ano Stark Strong 2026 | `lps/fecha-ano-26` | HTML estático | Queima de estoque até 18/12 às 17h58 (até 50% OFF, PIX) · seleção → WhatsApp comercial (tag Kommo "Campanha Natal" pela palavra "Fecha Ano") | em revisão | oficial: https://www.starkstrong.com.br/campanha/fecha-ano-26 · prévia: https://l9films.github.io/lps_stark_strong/natal/ |
 
 Status possíveis: `briefing` → `em produção` → `em revisão` → `publicada` → `encerrada`.
 

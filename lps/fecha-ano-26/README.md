@@ -9,7 +9,7 @@ Prévia de layout da LP de queima de estoque de Natal. Mesma mecânica da [Black
 | Objetivo | Gerar pedidos de orçamento de equipamentos em queima de estoque |
 | Público | Donos de academia (B2B) |
 | Oferta | Até 50% OFF em produtos selecionados, à pronta entrega, à vista no PIX, frete não incluso |
-| Validade | 07/12 a 26/12/2026 ou enquanto durar o estoque (contagem regressiva na página) |
+| Validade | até 18/12/2026 às 17h58 ou enquanto durar o estoque (contagem regressiva na página) |
 | CTA | Seleção → formulário → WhatsApp comercial (**ainda não ligado**) |
 | Prévia | https://l9films.github.io/lps_stark_strong/lps/2026-12-saldao-natal/ |
 | Plataforma | HTML estático, arquivo único (CSS/JS inline, árvore e pisca-pisca desenhados em SVG/canvas) |
